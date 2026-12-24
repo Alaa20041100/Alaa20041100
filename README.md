@@ -17,7 +17,7 @@ I build web apps and keep systems running — currently working as an IT Support
 | ------- | ---------- | ----- |
 | **Barbie** | Women's clothing store — Arabic RTL catalog & cart, orders via WhatsApp | React, Vite, Tailwind, Supabase, Vercel |
 | **Nexora** | Web agency — portfolio & client work | React, Tailwind |
-| **وصلها للشحن** | Shipping platform — price calculator, orders & tracking | React, Node.js, Express, MongoDB |
+| **[Dar Rania](https://darrania.com)** | Women's clothing store — Arabic RTL catalog & cart, orders via WhatsApp, live in production | React, Vite, Tailwind, Supabase, Vercel |
 | **AutoParts** | Auto parts e-commerce | React, Node.js |
 | **ALPHA** | IPTV project | React |
 
